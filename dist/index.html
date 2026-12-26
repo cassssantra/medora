@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medora | Online Pharmacy & Healthcare</title>
+  <meta name="description" content="Explore the Medora online pharmacy demo. Browse medicines and everyday healthcare essentials, try prescription ordering or schedule a home lab test.">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="preload" href="assets/DMSans_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="icons.js" defer></script>
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header id="header">
+    <div class="wrap mast">
+      <a class="brand" href="#home" aria-label="Medora home"><img width="40" height="40" src="assets/mark.svg" alt="">Medora</a>
+      <button class="location" data-act="location"><i data-icon="pin"></i><span><small>Deliver to</small><strong><span id="place">Greater Noida</span><i data-icon="down"></i></strong></span></button>
+      <form id="lookup" role="search" autocomplete="off">
+        <button aria-label="Search"><i data-icon="search"></i></button>
+        <input type="search" id="query" name="q" placeholder="Search for medicines, health products and more" aria-label="Search medicines, products and lab tests" aria-controls="suggestions" maxlength="100">
+        <button type="button" id="clear" aria-label="Clear search" data-act="clear" hidden><i data-icon="close"></i></button>
+        <div class="floating" id="suggestions" hidden></div>
+      </form>
+      <button class="account" data-act="account" aria-label="My account"><i data-icon="user"></i><span>Account</span></button>
+      <button id="cart" class="primary" data-act="cart"><i data-icon="cart"></i><span>Cart</span><b id="count" hidden></b></button>
+    </div>
+    <nav aria-label="Main navigation"><div class="wrap nav">
+      <button data-act="menu" data-id="meds" aria-expanded="false"><i data-icon="pill"></i>Medicines<i data-icon="down"></i></button>
+      <a href="#labs"><i data-icon="flask"></i>Lab Tests</a>
+      <button data-act="menu" data-id="health" aria-expanded="false"><i data-icon="heartpulse"></i>Healthcare<i data-icon="down"></i></button>
+      <a href="#category/5"><i data-icon="leaf"></i>Ayurveda</a>
+      <button data-act="offers"><i data-icon="discount"></i>Offers</button>
+      <button class="upload" data-act="rx"><i data-icon="upload"></i>Upload Prescription</button>
+    </div>
+    <div class="wrap float-anchor"><div class="floating" id="submenu" hidden></div></div></nav>
+  </header>
+  <main class="wrap" id="content" tabindex="-1"></main>
+  <footer>
+    <div class="wrap">
+      <div class="footgrid">
+        <div><a class="brand" href="#home"><img width="36" height="36" src="assets/mark.svg" alt="">Medora</a>
+          <p>Medicines, daily essentials and home lab tests, all in one place.</p></div>
+        <div><strong>Shop</strong><a href="#category/0">Medicines</a><a href="#shop">All products</a><a href="#labs">Lab tests</a><button data-act="offers">Offers</button></div>
+        <div><strong>My Medora</strong><button data-act="orders">My orders</button><button data-act="saved">Saved items</button><button data-act="rx">Upload prescription</button><button data-act="location">Delivery location</button></div>
+        <div><strong>Help</strong><button data-act="help">Common questions</button><button data-act="delivery">Delivery & returns</button><button data-act="privacy">Privacy & demo data</button></div>
+      </div>
+      <div class="disclaimer">Medora is a demo store. Product images, prices and availability are illustrative. No orders, prescriptions, test bookings or payments are sent to a provider.</div>
+    </div>
+  </footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="notice" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
